@@ -1,7 +1,7 @@
 import type { Config } from "tailwindcss";
 
 const config: Config = {
-  darkMode: ["class"],
+  darkMode: "class",
   content: [
     "./pages/**/*.{js,ts,jsx,tsx,mdx}",
     "./components/**/*.{js,ts,jsx,tsx,mdx}",
@@ -12,8 +12,8 @@ const config: Config = {
       colors: {
         background: "#050505",
         foreground: "#ffffff",
-        accent: "#FDC070",
-        "accent-hover": "#e5a85c",
+        accent: "#fdc017",
+        "accent-hover": "#e0a814",
         muted: "#333333",
         "muted-foreground": "#888888",
       },
